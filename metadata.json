@@ -1,0 +1,6 @@
+{
+  "name": "SkyVault",
+  "description": "One-screen weather forecast app with live Open-Meteo data and offline SQLite caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

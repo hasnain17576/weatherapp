@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SkyVault</string>
+    <string name="search_city_hint">Search any city worldwide…</string>
+    <string name="clear_search_desc">Clear search</string>
+    <string name="search_button_desc">Search cities</string>
+    <string name="refresh_weather_desc">Refresh live weather</string>
+    <string name="toggle_unit_desc">Switch temperature unit</string>
+    <string name="delete_city_desc">Remove saved city</string>
+    <string name="sqlite_cached_badge">SQLite Offline Cache</string>
+    <string name="live_synced_badge">Live • Saved in SQLite</string>
+    <string name="feels_like_label">Feels like</string>
+    <string name="high_low_format">H: %1$s  L: %2$s</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="uv_index_label">UV Index</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="hourly_forecast_title">24-Hour Outlook</string>
+    <string name="daily_forecast_title">7-Day Forecast</string>
+    <string name="saved_cities_title">Saved in SQLite</string>
+    <string name="quick_cities_label">Popular Cities</string>
+    <string name="offline_notice">Offline mode — showing last SQLite snapshot</string>
+    <string name="retry_action">Retry</string>
+    <string name="empty_state_title">Find your sky</string>
+    <string name="empty_state_subtitle">Search any city above to fetch live forecasts and store them locally in SQLite for instant offline access.</string>
+    <string name="search_no_results">No matching cities found. Try another spelling.</string>
+    <string name="search_error_message">Could not reach city search. You can still view saved SQLite cities.</string>
+</resources>
